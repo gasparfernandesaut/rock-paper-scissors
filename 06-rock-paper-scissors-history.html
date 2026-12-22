@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Recent Games - Rock Paper Scissors</title>
+    <link rel="stylesheet" href="06-rock-paper-scissors.css">
+    <script src="06-rock-paper-scissors-history.js" defer></script>
+    <script src="06-rock-paper-scissors-reset.js" defer></script>
+  </head>
+  <body>
+    <button id="theme-toggle" class="theme-toggle" type="button"></button>
+
+    <main class="game-card">
+      <h1 class="game-title">Recent Games</h1>
+      <p class="history-description">Your 10 most recent rounds</p>
+      <p id="history-empty" class="history-empty" hidden>No games played yet.</p>
+      <ol id="history-list" class="history-list" aria-label="Recent game history"></ol>
+      <a class="reset-button history-back-button" href="06-rock-paper-scissors.html">Back to Game</a>
+    </main>
+    <button id="full-reset-button" class="site-reset-button" type="button">Reset All Data</button>
+  </body>
+</html>

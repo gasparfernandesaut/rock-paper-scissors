@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="06-rock-paper-scissors.css">
+    <script src="06-rock-paper-scissors.js" defer></script>
+    <script src="06-rock-paper-scissors-reset.js" defer></script>
+  </head>
+  <body>
+
+    <button id="theme-toggle" class="theme-toggle" type="button"></button>
+
+    <main class="game-card">
+      <h1 class="game-title">Rock Paper Scissors</h1>
+
+      <button class="move-button" data-move="rock" aria-label="Rock">🪨</button>
+      <button class="move-button" data-move="paper" aria-label="Paper">📄</button>
+      <button class="move-button" data-move="scissors" aria-label="Scissors">✂️</button>
+
+      <p class="keyboard-hint">
+        Shortcuts:
+        <kbd>←</kbd> rock ·
+        <kbd>↓</kbd> paper ·
+        <kbd>→</kbd> scissors ·
+        <kbd>↑</kbd> auto play ·
+        <kbd>Enter</kbd> stop auto play / reset score
+      </p>
+
+      <!-- Estes parágrafos mostram o resultado da jogada e o placar atualizado. -->
+      <p id="result" aria-live="polite"></p>
+      <p id="score" aria-live="polite">Wins: 0, Ties: 0, Losses: 0</p>
+      <p id="win-streak" class="streak-stat" aria-live="polite">Current win streak: 0</p>
+      <p id="best-win-streak" class="streak-stat" aria-live="polite">Best win streak: 0</p>
+      <div class="game-controls">
+        <div class="game-actions">
+          <button id="reset-button" class="reset-button">Reset Score</button>
+          <button id="auto-play-button" class="reset-button auto-play-button" aria-pressed="false">Auto Play</button>
+          <a id="history-button" class="reset-button history-button" href="06-rock-paper-scissors-history.html">Recent Games</a>
+          <div class="speed-control">
+            <label for="auto-play-speed">Speed</label>
+            <input id="auto-play-speed" type="range" min="100" max="3000" step="100" value="1000" aria-valuetext="1.0 seconds per move">
+            <output id="auto-play-speed-value" for="auto-play-speed">1.0 s</output>
+          </div>
+        </div>
+        <p class="auto-play-status" aria-live="polite">
+          <span class="auto-play-indicator" aria-hidden="true"></span>
+          <span id="auto-play-status-text">Auto Play is off</span>
+        </p>
+      </div>
+    </main>
+
+    <button id="full-reset-button" class="site-reset-button" type="button">Reset All Data</button>
+  </body>
+</html>
