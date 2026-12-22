@@ -1,5 +1,7 @@
 # Rock Paper Scissors
 
+**[▶ Play the live game](https://gasparfernandesaut.github.io/rock-paper-scissors/06-rock-paper-scissors.html)**
+
 A browser-based Rock Paper Scissors game built with HTML, CSS, and vanilla JavaScript. Play against the computer, track your score and recent rounds, or let the game play automatically.
 
 ## Features
